@@ -1,0 +1,12 @@
+owner,env,role,total_vms,zombie_vms,rightsize_vms,optimized_vms,total_spend_usd,potential_savings_usd,savings_pct
+materna-net-services,prod,web-api-server,9,0,5,4,726,255.12,35.14
+bitbrains-fin-storage,prod,database-cache,2,0,1,1,432,43.2,10
+bitbrains-fin-storage,prod,idle-standby,6,2,2,2,372.61,233.94,62.78
+bitbrains-rnd-lab,test,idle-standby,4,2,1,1,159.85,105.2,65.81
+bitbrains-fin-compute,prod,app-worker,2,0,1,1,121.97,42.77,35.07
+bitbrains-rnd-lab,test,app-worker,1,0,0,1,36,0,0
+bitbrains-rnd-lab,dev,database-cache,1,0,1,0,43.2,19.44,45
+bitbrains-rnd-lab,dev,app-worker,2,0,0,2,72,0,0
+bitbrains-rnd-lab,test,web-api-server,1,0,1,0,86.4,43.2,50
+materna-gov-core,prod,database-cache,1,0,1,0,80.64,40.32,50
+bitbrains-rnd-lab,test,batch-compute,1,0,0,1,36,0,0
